@@ -21,7 +21,7 @@ def task(input: str) -> dict:
 
     # Call Gemini and measure time
     gemini_content = ""
-    gemini_duration = 0.0
+    gemini_duration = 0.5
     try:
         gemini_start = time.time()
         gemini_response = client.chat.completions.create(
